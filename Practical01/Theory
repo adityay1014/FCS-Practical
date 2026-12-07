@@ -1,0 +1,40 @@
+Part 1: Installation and Customization of Linux on VirtualBox
+
+Linux is an open-source, Unix-like operating system kernel created by Linus Torvalds in 1991. Distributions like Ubuntu, Fedora, and Debian package the kernel with system utilities and desktop environments. Using Oracle VM VirtualBox, we can run Ubuntu inside a virtual machine without changing the host OS.
+Step 1: Download VirtualBox and Ubuntu ISO
+Download Oracle VM VirtualBox from virtualbox.org and install it on the host machine. Download the Ubuntu 64-bit desktop ISO image from the official Ubuntu website.
+Step 2: Create a New Virtual Machine
+Open VirtualBox and click 'New'. Enter a VM name such as Ubuntu 22.04, set Type to Linux, and Version to Ubuntu (64-bit), then click Next.
+Step 3: Allocate RAM and Virtual Hard Disk
+Allocate at least 2048 MB of RAM. Select 'Create a virtual hard disk now', choose VDI (VirtualBox Disk Image), pick 'Dynamically allocated', and set disk size (10 GB to 25 GB).
+Step 4: Attach ISO and Complete Installation
+Open Settings -> Storage, attach the Ubuntu ISO to the empty optical drive, and click Start. Follow the installation prompts, then eject the ISO and reboot the VM.
+
+Part 2: Installation of GCC Compiler on Linux
+GCC (GNU Compiler Collection) compiles C and C++ source files into machine executables.
+Step 1: Update package list and install build-essential
+sudo apt update
+Refreshes the local package index.
+sudo apt install build-essential 
+Installs gcc, g++, make, and standard C libraries.
+Step 2: Verify GCC installation
+gcc --version
+Displays the installed GCC compiler version.
+ 
+Part 3: Compilation and Execution of a C Program
+Create a file hello.c using touch and vi/nano, compile it using gcc hello.c, and run the default output file ./a.out as shown below:
+
+Part 4: Time Stamping
+Linux maintains three timestamps for each file: Access time (atime), Modify time (mtime), and Change time (ctime). The stat command displays all three timestamps together.
+stat g4.txt
+Displays size, permissions, inode, and access, modify, change, and birth timestamps.
+touch -a -t 200001181025.16 g4.txt
+Manually changes the access timestamp (-a) to the specified date and time.
+touch -m -t 200001181025.16 g4.txt
+Manually changes the modification timestamp (-m) to the specified date and time.
+
+Part 5: Automating Execution using Makefile
+For multi-file C projects (calc.h, main.c, add.c, sub.c, mul.c), a Makefile automates compilation and linking so only modified files are rebuilt. Below are the main.c file, the makefile in nano, and the build execution output:
+
+Result
+Ubuntu Linux was installed on VirtualBox, GCC was installed and verified, a C program was compiled and executed, file timestamps were modified, and a multi-file build was automated with a Makefile.
