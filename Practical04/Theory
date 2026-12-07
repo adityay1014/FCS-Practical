@@ -10,3 +10,6 @@ hostname (-i, -I, -f) / date (-u, +FORMAT) / cal (-3, -y, -j)
 Displays system hostname, formatted date/time, and terminal calendar.
 man (-k, -f) / help (-d, -m) / history (-c, -d) / clear / reboot (-f, -p)
 Opens manual pages, Bash built-in help, command history, clears the screen, or restarts the system.
+
+Result : 
+User identity, privilege escalation, system monitoring, help, and terminal control commands were successfully executed.
