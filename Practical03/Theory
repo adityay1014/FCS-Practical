@@ -1,0 +1,13 @@
+Commands and Options
+
+pwd (-L, -P)
+Prints the logical working directory path (-L) or resolves symbolic links to the physical path (-P).
+cd (~, .., -, /, -P)
+Navigates across directories or follows physical paths.
+mkdir (-p, -m, -v)
+Creates nested parent directories (-p), sets permissions (-m 755), and shows verbose output (-v).
+rmdir (-p, -v, --ignore-fail-on-non-empty)
+Safely removes empty directories and empty parent paths without deleting non-empty folders.
+
+Result : 
+Directory-oriented commands pwd, cd, mkdir, and rmdir were executed with their options to create, traverse, and safely remove nested directories.
