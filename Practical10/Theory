@@ -1,0 +1,20 @@
+Comparison of Service Models:
+
+Model | What It Provides                                 | Example
+------|--------------------------------------------------|----------------------
+IaaS  | Virtual infrastructure (VMs, storage, networking)| Google Compute Engine
+PaaS  | Managed platform for building and deploying apps | Google App Engine
+SaaS  | Ready-to-use software accessed via web browser   | Google Docs
+
+Practical Implementation
+Part A: IaaS using Google Compute Engine
+In Google Cloud Console, go to Compute Engine -> VM Instances -> Create Instance, name it cloud-lab with Ubuntu Linux, click Create, and open SSH to run Linux commands:
+
+Part B: PaaS using Google App Engine
+Open Google App Engine in Google Cloud Console. Developers deploy application code directly without configuring physical servers or OS patches, demonstrating PaaS.
+
+Part C: SaaS using Google Docs
+Open Google Docs in a browser, create a document, type text, and save/share it online with zero infrastructure management, demonstrating SaaS.
+
+Result:
+IaaS, PaaS, and SaaS models were studied and demonstrated using Google Compute Engine, Google App Engine, and Google Docs.
