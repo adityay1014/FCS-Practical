@@ -1,0 +1,12 @@
+Command Summary
+
+whoami / id (-u, -g, -G, -n) / who (-H, -b, -a) / tty (-s)
+Displays active user, numeric UID/GID, logged-in sessions, and terminal device path.
+su (-, -c) / sudo (-u, -i, -l, -v, -k)
+Switches user shells or runs privileged administrative commands as root.
+uname (-a, -s, -r, -m) / uptime (-p, -s) / free (-h, -m, -g)
+Displays kernel details, system uptime/load averages, and RAM/swap usage.
+hostname (-i, -I, -f) / date (-u, +FORMAT) / cal (-3, -y, -j)
+Displays system hostname, formatted date/time, and terminal calendar.
+man (-k, -f) / help (-d, -m) / history (-c, -d) / clear / reboot (-f, -p)
+Opens manual pages, Bash built-in help, command history, clears the screen, or restarts the system.
