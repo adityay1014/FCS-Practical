@@ -1,0 +1,20 @@
+Commands and Options
+ls (-l, -a, -h, -R, -t)
+Lists directory contents in long format, including hidden files, human-readable sizes, recursive subfolders, or sorted by time.
+cd (~, .., -, /)
+Changes directory to home, parent, previous working directory, or root.
+cp (-r, -i, -v, -u)
+Copies files or directories recursively, interactively, verbosely, or only when newer.
+mv (-i, -f, -v, -n)
+Moves or renames files and directories.
+rm (-r, -f, -i, -d)
+Deletes files or directories permanently; -i prompts before every removal.
+cat (-n, -b, -E, -s) / less (-N)
+Displays full file contents or opens long files with pagination and search (/pattern, q to quit).
+whereis (-b, -m, -s) / whatis
+Finds command binary/main page paths and prints single-line manual summaries.
+
+Result
+Basic Linux navigation, file manipulation, file viewing, and documentation commands were executed and verified.
+
+ 
