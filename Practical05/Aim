@@ -1,0 +1,2 @@
+Aim: 
+To write and run C programs using fork(), execlp(), and wait() system calls in Linux and observe parent-child process behavior and exit status synchronization.
