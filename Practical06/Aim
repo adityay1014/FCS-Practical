@@ -1,0 +1,2 @@
+Aim:
+To analyze Linux virtual memory usage with free and vmstat, and to observe heap expansion using sbrk(), malloc() allocation thresholds, and demand paging (VIRT vs. RSS).
