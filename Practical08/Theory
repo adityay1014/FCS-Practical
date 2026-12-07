@@ -1,10 +1,10 @@
 Quick Reference Table
 
-Category	   |          Commands	                |                   Common Options
--------------|------------------------------------|---------------------------------------
+Category	   |          Commands	                 |          Common Options
+------------|------------------------------------|---------------------------------------
 Navigation	 |  pwd, ls, cd	                      |  -l, -a, -h, ~, .., -
 Management	 |  mkdir, touch, cp, mv, rm, rmdir	  |  -p, -r, -i, -f, -v
-Viewing	     |  cat, less, head, tail	            |  -n, -N, /search, q
+Viewing	    |  cat, less, head, tail	            |  -n, -N, /search, q
 Help	       |  man, whatis, --help	              |   -k (keyword search), section numbers
 
 
