@@ -1,0 +1,12 @@
+Procedure and Command Reference : 
+Create an empty repository named github-sync-demo on github.com (without README, .gitignore, or license) and copy its HTTPS URL. Authenticate with a Personal Access Token (PAT) when pushing over HTTPS.
+
+Command                          | Action
+---------------------------------|------------------------------------------------------------------
+git remote add origin <url>      | Links the local repository to the GitHub remote URL
+git push -u origin main          | Uploads local commits and sets upstream branch tracking
+git clone <url> [dir]            | Downloads a remote repository into a new local folder
+git fetch / git pull origin main | Downloads remote updates (and merges with pull)
+
+Result:
+A GitHub repository was created, linked to a local repository, cloned to a secondary workspace, and synchronized using git push and git pull.
