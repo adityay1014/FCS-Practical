@@ -1,0 +1,12 @@
+Theory
+Linux isolates each process inside a virtual address space divided into 4 KB pages. Physical RAM frames are assigned lazily on first read/write (demand paging). Small malloc() requests expand the heap via brk()/sbrk(), while large allocations (>= 128 KB) use mmap().
+
+Section    	   |      Column	                 |                   Description
+---------------|-------------------------------|----------------------------------------------------------------
+Procs	         |    r / b	                     |    Runnable processes waiting for CPU / I/O blocked processes
+Memory	       |    swpd, free, buff, cache	   |    Swap used, idle RAM, buffers, and page cache (KB)
+Swap / IO  	   |    si, so / bi, bo	           |    Swap in/out and block device read/write rates
+System / CPU	 |    in, cs / us, sy, id, wa	   |    Interrupts, context switches, and CPU time breakdown (%)
+
+Result:
+System memory telemetry (free, vmstat), heap expansion via sbrk(), and demand paging behavior were successfully demonstrated.
