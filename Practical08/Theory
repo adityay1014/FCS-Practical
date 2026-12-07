@@ -1,11 +1,11 @@
 Quick Reference Table
 
-Category   | Commands                    | Common Options
------------|-----------------------------|--------------------------------------
-Navigation | pwd, ls, cd                 | -l, -a, -h, ~, .., -
+Category   | Commands                        | Common Options
+-----------|---------------------------------|--------------------------------------
+Navigation | pwd, ls, cd                     | -l, -a, -h, ~, .., -
 Management | mkdir, touch, cp, mv, rm, rmdir | -p, -r, -i, -f, -v
-Viewing    | cat, less, head, tail       | -n, -N, /search, q
-Help       | man, whatis, --help         | -k (keyword search), section numbers
+Viewing    | cat, less, head, tail           | -n, -N, /search, q
+Help       | man, whatis, --help             | -k (keyword search), section numbers
 
 Result
 Linux command-line operations for file management, navigation, text inspection, help lookup, and safe cleanup were completed.
