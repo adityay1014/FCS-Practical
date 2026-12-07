@@ -1,0 +1,12 @@
+Part 1: Process Creation using fork()
+fork() duplicates the calling process, returning 0 to the child and the child's PID to the parent. Below is fork_demo.c opened in nano:
+
+Part 2: Replacing Process Image using execlp()
+execlp() replaces the child's address space with a new executable (ls -l). Below is exec_demo.c in nano:
+
+Part 3: Parent-Child Synchronization using wait()
+wait() blocks the parent until the child terminates and retrieves its exit status with WIFEXITED and WEXITSTATUS. Below is wait_demo.c in nano:
+
+
+Result
+Process creation with fork(), image replacement with execlp(), and synchronization with wait() were implemented and verified.
