@@ -1,0 +1,22 @@
+VM Configuration: 
+
+Parameter                    | Value
+-----------------------------|--------------------------------------
+VM Name                      | cloud-lab-vm
+Operating System / Boot Disk | Ubuntu Linux
+Machine Type                 | Small / basic configuration (e2-micro)
+Network                      | Default
+
+Observation Table:
+
+S. No. | Operation          | Command                          | Observed Output / Result
+-------|--------------------|----------------------------------|-------------------------------------------
+1      | Current directory  | pwd                              | /home/student
+2      | Create & enter dir | mkdir cloudlab && cd cloudlab    | Moved into /home/student/cloudlab
+3      | Create & view file | echo "..." > test.txt; cat test.txt | Cloud Computing Lab
+4      | Current user       | whoami                           | student
+5      | Memory & Disk      | free -h / df -h /                | 970Mi total RAM; 7.2G available disk
+6      | Linux version      | uname -a                         | Linux cloud-lab-vm 6.5.0-1020-gcp x86_64
+
+Result
+An Ubuntu Linux VM (cloud-lab-vm) was created on Google Cloud Compute Engine, accessed over SSH, and verified with basic Linux commands.
