@@ -1,0 +1,14 @@
+Requirements and Procedure
+Host computer (minimum 4 GB RAM), Oracle VirtualBox, and Ubuntu 64-bit ISO. Create a VM named Ubuntu-Lab (Linux -> Ubuntu 64-bit), allocate 2048 MB RAM and a 20 GB dynamically allocated VDI disk, attach the Ubuntu ISO, complete installation, and run commands in Terminal.
+
+Observation Table:
+S. No. | Activity                 | Observation
+-------|--------------------------|----------------------------------------------
+1      | Virtualization software  | Oracle VirtualBox
+2      | Virtual machine name     | Ubuntu-Lab
+3      | Guest OS / RAM / Disk    | Ubuntu Linux (64-bit) / 2 GB RAM / 20 GB VDI
+4      | Directory & file created | lab / test.txt
+5      | File content             | Virtualization Lab
+
+Result:
+The Ubuntu-Lab virtual machine was created in Oracle VirtualBox, Ubuntu Linux was installed, and basic commands were executed inside the VM.
