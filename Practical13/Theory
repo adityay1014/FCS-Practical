@@ -1,0 +1,22 @@
+Monitoring Commands:
+
+Command  | Purpose
+---------|-------------------------------------------------------------------------------
+top      | Displays real-time running processes, CPU load, and memory usage (press q to exit)
+htop     | Interactive process viewer with per-core CPU and memory bars (press F10 to exit)
+vmstat 2 | Reports process queue, memory, swap, I/O, and CPU stats every 2 seconds
+iostat 2 | Displays CPU utilization and disk read/write I/O rates (from sysstat package)
+free -h  | Shows total, used, free, buff/cache, and available RAM and swap
+
+Observation Table:
+
+S. No. | Command  | Parameter Monitored     | Observation
+-------|----------|-------------------------|----------------------------------------------------------
+1      | top      | CPU & Processes         | Displayed PID list, load average (0.14), and CPU/RAM %
+2      | htop     | CPU, Memory & Processes | Interactive per-core CPU bars and process tree
+3      | vmstat 2 | CPU, Memory & Swap      | Showed runnable tasks, cache KB, and ~98% idle CPU
+4      | iostat 2 | Disk Activity & CPU     | Reported sda read/write KB/s and 0.11% iowait
+5      | free -h  | Memory & Swap           | 1.9Gi total RAM, 618Mi used, 1.2Gi available
+
+Result
+Linux system performance was analyzed by monitoring CPU load, memory usage, disk I/O activity, and running processes using top, htop, vmstat, iostat, and free.
