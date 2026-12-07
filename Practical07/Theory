@@ -1,0 +1,13 @@
+Setup and Summary of Commands
+Install Git using sudo apt install git -y, then set user.name, user.email, and init.defaultBranch main via git config --global.
+
+        Command	                |                      Description
+--------------------------------|--------------------------------------------------------------
+git init	                      |     Initializes a new empty Git repository in the current folder
+git status	                    |     Shows tracked, untracked, modified, and staged files
+git add <file> / .	            |     Stages modified or untracked files for the next commit
+git commit -m "msg"       	    |     Records staged changes into local commit history
+git diff / git log --oneline	  |     Shows line differences and condensed commit history
+
+Result
+Git was installed, configured, and used to initialize a repository, stage and commit files, and inspect commit history.
