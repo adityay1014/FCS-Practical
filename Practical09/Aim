@@ -1,0 +1,2 @@
+Aim:
+To create a remote GitHub repository, link it to a local Git repository, push commits, clone the repository to a second folder, and synchronize changes using git pull.
